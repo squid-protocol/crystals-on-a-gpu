@@ -1,0 +1,802 @@
+[
+ {
+  "dim": 1,
+  "n_per_cell": 1,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 5.0,
+  "known_density": 1.0,
+  "best_density": 1.0,
+  "median_density": 1.0,
+  "success_rate": 1.0,
+  "best_match": "Z (equal spacing)",
+  "best_kissing": 2.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    2.0
+   ],
+   [
+    2.0,
+    2.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "Z (equal spacing)": 64
+  }
+ },
+ {
+  "dim": 1,
+  "n_per_cell": 2,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.8,
+  "known_density": 1.0,
+  "best_density": 1.0,
+  "median_density": 0.9999948143959045,
+  "success_rate": 0.94921875,
+  "best_match": "Z (equal spacing)",
+  "best_kissing": 2.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    2.0
+   ],
+   [
+    2.0,
+    2.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "Z (equal spacing)": 64
+  }
+ },
+ {
+  "dim": 1,
+  "n_per_cell": 3,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.7,
+  "known_density": 1.0,
+  "best_density": 0.9999980926513672,
+  "median_density": 0.9999961853027344,
+  "success_rate": 0.9453125,
+  "best_match": "Z (equal spacing)",
+  "best_kissing": 2.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    2.0
+   ],
+   [
+    2.0,
+    2.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "Z (equal spacing)": 64
+  }
+ },
+ {
+  "dim": 1,
+  "n_per_cell": 4,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.7,
+  "known_density": 1.0,
+  "best_density": 0.9999995827674866,
+  "median_density": 0.9999990463256836,
+  "success_rate": 0.9453125,
+  "best_match": "Z (equal spacing)",
+  "best_kissing": 2.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    2.0
+   ],
+   [
+    2.0,
+    2.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "Z (equal spacing)": 64
+  }
+ },
+ {
+  "dim": 1,
+  "n_per_cell": 6,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.7,
+  "known_density": 1.0,
+  "best_density": 0.9999930262565613,
+  "median_density": 0.9999728202819824,
+  "success_rate": 0.9453125,
+  "best_match": "Z (equal spacing)",
+  "best_kissing": 2.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    2.0
+   ],
+   [
+    2.0,
+    2.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "Z (equal spacing)": 64
+  }
+ },
+ {
+  "dim": 1,
+  "n_per_cell": 8,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.8,
+  "known_density": 1.0,
+  "best_density": 0.999992847442627,
+  "median_density": 0.9999752044677734,
+  "success_rate": 0.94140625,
+  "best_match": "Z (equal spacing)",
+  "best_kissing": 2.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    2.0
+   ],
+   [
+    2.0,
+    2.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "Z (equal spacing)": 64
+  }
+ },
+ {
+  "dim": 2,
+  "n_per_cell": 1,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.6,
+  "known_density": 0.9068996821171089,
+  "best_density": 0.9068995714187622,
+  "median_density": 0.906897246837616,
+  "success_rate": 1.0,
+  "best_match": "hexagonal A2",
+  "best_kissing": 6.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    6.0
+   ],
+   [
+    1.7321,
+    6.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "hexagonal A2": 64
+  }
+ },
+ {
+  "dim": 2,
+  "n_per_cell": 2,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.7,
+  "known_density": 0.9068996821171089,
+  "best_density": 0.9068979024887085,
+  "median_density": 0.906890869140625,
+  "success_rate": 1.0,
+  "best_match": "hexagonal A2",
+  "best_kissing": 6.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    6.0
+   ],
+   [
+    1.7321,
+    6.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "hexagonal A2": 64
+  }
+ },
+ {
+  "dim": 2,
+  "n_per_cell": 3,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.8,
+  "known_density": 0.9068996821171089,
+  "best_density": 0.906895101070404,
+  "median_density": 0.9068833589553833,
+  "success_rate": 1.0,
+  "best_match": "hexagonal A2",
+  "best_kissing": 6.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    6.0
+   ],
+   [
+    1.7321,
+    6.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "hexagonal A2": 64
+  }
+ },
+ {
+  "dim": 2,
+  "n_per_cell": 4,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.9,
+  "known_density": 0.9068996821171089,
+  "best_density": 0.9068950414657593,
+  "median_density": 0.9068758487701416,
+  "success_rate": 1.0,
+  "best_match": "hexagonal A2",
+  "best_kissing": 6.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    6.0
+   ],
+   [
+    1.7321,
+    6.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "hexagonal A2": 64
+  }
+ },
+ {
+  "dim": 2,
+  "n_per_cell": 6,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 5.4,
+  "known_density": 0.9068996821171089,
+  "best_density": 0.9068922400474548,
+  "median_density": 0.9068542122840881,
+  "success_rate": 0.98828125,
+  "best_match": "hexagonal A2",
+  "best_kissing": 6.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    6.0
+   ],
+   [
+    1.7321,
+    6.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "hexagonal A2": 64
+  }
+ },
+ {
+  "dim": 2,
+  "n_per_cell": 8,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 8.4,
+  "known_density": 0.9068996821171089,
+  "best_density": 0.9068868160247803,
+  "median_density": 0.906852662563324,
+  "success_rate": 0.9609375,
+  "best_match": "hexagonal A2",
+  "best_kissing": 6.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    6.0
+   ],
+   [
+    1.7321,
+    6.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "hexagonal A2": 64
+  }
+ },
+ {
+  "dim": 3,
+  "n_per_cell": 1,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.8,
+  "known_density": 0.7404804896930611,
+  "best_density": 0.7404788136482239,
+  "median_density": 0.7404722571372986,
+  "success_rate": 1.0,
+  "best_match": "FCC (D3)",
+  "best_kissing": 12.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    12.0
+   ],
+   [
+    1.4142,
+    6.0
+   ],
+   [
+    1.7321,
+    24.0
+   ],
+   [
+    2.0,
+    12.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "FCC (D3)": 64
+  }
+ },
+ {
+  "dim": 3,
+  "n_per_cell": 2,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 3.8,
+  "known_density": 0.7404804896930611,
+  "best_density": 0.7404745221138,
+  "median_density": 0.7404609322547913,
+  "success_rate": 1.0,
+  "best_match": "FCC (D3)",
+  "best_kissing": 12.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    12.0
+   ],
+   [
+    1.4142,
+    6.0
+   ],
+   [
+    1.7321,
+    24.0
+   ],
+   [
+    2.0,
+    12.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "HCP": 30,
+   "FCC (D3)": 34
+  }
+ },
+ {
+  "dim": 3,
+  "n_per_cell": 3,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 4.1,
+  "known_density": 0.7404804896930611,
+  "best_density": 0.7404715418815613,
+  "median_density": 0.740452229976654,
+  "success_rate": 1.0,
+  "best_match": "FCC (D3)",
+  "best_kissing": 12.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    12.0
+   ],
+   [
+    1.4142,
+    6.0
+   ],
+   [
+    1.7321,
+    24.0
+   ],
+   [
+    2.0,
+    12.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "other optimum": 22,
+   "FCC (D3)": 42
+  }
+ },
+ {
+  "dim": 3,
+  "n_per_cell": 4,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 5.2,
+  "known_density": 0.7404804896930611,
+  "best_density": 0.7404696941375732,
+  "median_density": 0.7404454946517944,
+  "success_rate": 0.96875,
+  "best_match": "HCP",
+  "best_kissing": 12.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    12.0
+   ],
+   [
+    1.4142,
+    6.0
+   ],
+   [
+    1.633,
+    2.0
+   ],
+   [
+    1.7321,
+    18.0
+   ],
+   [
+    1.9149,
+    12.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "HCP": 29,
+   "FCC (D3)": 29,
+   "other optimum": 6
+  }
+ },
+ {
+  "dim": 3,
+  "n_per_cell": 6,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 9.3,
+  "known_density": 0.7404804896930611,
+  "best_density": 0.7404637336730957,
+  "median_density": 0.7404378056526184,
+  "success_rate": 0.94140625,
+  "best_match": null,
+  "best_kissing": 12.0,
+  "best_uniform_environment": false,
+  "best_shells": [
+   [
+    1.0,
+    12.0
+   ],
+   [
+    1.4142,
+    6.0
+   ],
+   [
+    1.633,
+    1.33
+   ],
+   [
+    1.7321,
+    20.0
+   ],
+   [
+    1.9149,
+    8.0
+   ],
+   [
+    2.0,
+    8.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "FCC (D3)": 26,
+   "other optimum": 22,
+   "HCP": 16
+  }
+ },
+ {
+  "dim": 3,
+  "n_per_cell": 8,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 16.3,
+  "known_density": 0.7404804896930611,
+  "best_density": 0.7404609322547913,
+  "median_density": 0.7404058575630188,
+  "success_rate": 0.75,
+  "best_match": "HCP",
+  "best_kissing": 12.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    12.0
+   ],
+   [
+    1.4142,
+    6.0
+   ],
+   [
+    1.633,
+    2.0
+   ],
+   [
+    1.7321,
+    18.0
+   ],
+   [
+    1.9149,
+    12.0
+   ],
+   [
+    2.0,
+    6.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "FCC (D3)": 30,
+   "other optimum": 13,
+   "HCP": 21
+  }
+ },
+ {
+  "dim": 4,
+  "n_per_cell": 1,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 4.6,
+  "known_density": 0.6168502750680849,
+  "best_density": 0.6168431639671326,
+  "median_density": 0.6168088316917419,
+  "success_rate": 0.80859375,
+  "best_match": "D4 (24-cell)",
+  "best_kissing": 24.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    24.0
+   ],
+   [
+    1.4142,
+    24.0
+   ],
+   [
+    1.7321,
+    96.0
+   ],
+   [
+    2.0,
+    24.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "D4 (24-cell)": 64
+  }
+ },
+ {
+  "dim": 4,
+  "n_per_cell": 2,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 6.9,
+  "known_density": 0.6168502750680849,
+  "best_density": 0.6168373227119446,
+  "median_density": 0.6167682409286499,
+  "success_rate": 0.6328125,
+  "best_match": "D4 (24-cell)",
+  "best_kissing": 24.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    24.0
+   ],
+   [
+    1.4142,
+    24.0
+   ],
+   [
+    1.7321,
+    96.0
+   ],
+   [
+    2.0,
+    24.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "D4 (24-cell)": 64
+  }
+ },
+ {
+  "dim": 4,
+  "n_per_cell": 3,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 12.3,
+  "known_density": 0.6168502750680849,
+  "best_density": 0.6168299317359924,
+  "median_density": 0.6167665719985962,
+  "success_rate": 0.796875,
+  "best_match": "D4 (24-cell)",
+  "best_kissing": 24.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    24.0
+   ],
+   [
+    1.4142,
+    24.0
+   ],
+   [
+    1.7321,
+    96.0
+   ],
+   [
+    2.0,
+    24.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "D4 (24-cell)": 64
+  }
+ },
+ {
+  "dim": 4,
+  "n_per_cell": 4,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 21.4,
+  "known_density": 0.6168502750680849,
+  "best_density": 0.6168262362480164,
+  "median_density": 0.6166954040527344,
+  "success_rate": 0.56640625,
+  "best_match": "D4 (24-cell)",
+  "best_kissing": 24.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    24.0
+   ],
+   [
+    1.4142,
+    24.0
+   ],
+   [
+    1.7321,
+    96.0
+   ],
+   [
+    2.0,
+    24.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "D4 (24-cell)": 64
+  }
+ },
+ {
+  "dim": 4,
+  "n_per_cell": 6,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 49.3,
+  "known_density": 0.6168502750680849,
+  "best_density": 0.6168189644813538,
+  "median_density": 0.616669237613678,
+  "success_rate": 0.5625,
+  "best_match": "D4 (24-cell)",
+  "best_kissing": 24.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    24.0
+   ],
+   [
+    1.4142,
+    24.0
+   ],
+   [
+    1.7321,
+    96.0
+   ],
+   [
+    2.0,
+    24.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "D4 (24-cell)": 64
+  }
+ },
+ {
+  "dim": 4,
+  "n_per_cell": 8,
+  "trials": 256,
+  "steps": 3000,
+  "seconds": 90.3,
+  "known_density": 0.6168502750680849,
+  "best_density": 0.6168137192726135,
+  "median_density": 0.6166388988494873,
+  "success_rate": 0.55859375,
+  "best_match": "D4 (24-cell)",
+  "best_kissing": 24.0,
+  "best_uniform_environment": true,
+  "best_shells": [
+   [
+    1.0,
+    24.0
+   ],
+   [
+    1.4142,
+    24.0
+   ],
+   [
+    1.7321,
+    96.0
+   ],
+   [
+    2.0,
+    24.0
+   ]
+  ],
+  "optimum_kinds_sampled": {
+   "D4 (24-cell)": 64
+  }
+ }
+]

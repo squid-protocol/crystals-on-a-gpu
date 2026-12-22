@@ -1,0 +1,3 @@
+seed=0 steps=20000 noise_steps=2800: E8 found 56/64  best density 0.25366
+seed=1 steps=20000 noise_steps=2800: E8 found 57/64  best density 0.25366
+seed=2 steps=20000 noise_steps=2800: E8 found 58/64  best density 0.25367

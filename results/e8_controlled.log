@@ -1,0 +1,6 @@
+seed=0 steps=  4000: E8 found 0/64  best density 0.19814  (18s)
+seed=0 steps= 20000: E8 found 58/64  best density 0.25366  (86s)
+seed=1 steps=  4000: E8 found 0/64  best density 0.20069  (17s)
+seed=1 steps= 20000: E8 found 58/64  best density 0.25365  (88s)
+seed=2 steps=  4000: E8 found 0/64  best density 0.20044  (25s)
+seed=2 steps= 20000: E8 found 60/64  best density 0.25366  (89s)

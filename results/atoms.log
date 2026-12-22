@@ -1,0 +1,55 @@
+=== atoms D=2 N=2000 box filling=0.6
+  ordered threshold (glass-calibrated) = 0.178
+  T=2.000 ordered=0.281 shell=5
+  T=1.756 ordered=0.267 shell=5
+  T=1.541 ordered=0.282 shell=5
+  T=1.353 ordered=0.270 shell=5
+  T=1.188 ordered=0.264 shell=5
+  T=1.043 ordered=0.272 shell=5
+  T=0.915 ordered=0.306 shell=5
+  T=0.804 ordered=0.267 shell=5
+  T=0.706 ordered=0.265 shell=5
+  T=0.619 ordered=0.281 shell=5
+  T=0.544 ordered=0.290 shell=5
+  T=0.477 ordered=0.126 shell=5
+  T=0.419 ordered=0.157 shell=5
+  T=0.368 ordered=0.465 shell=5
+  nucleation at T=0.368: holding while the crystal grows
+    grow   20000 ordered=0.604
+    grow   40000 ordered=0.603
+    grow   60000 ordered=0.624
+  T=0.323 ordered=0.752 shell=6
+  T=0.283 ordered=0.793 shell=6
+  T=0.249 ordered=0.801 shell=6
+  T=0.218 ordered=0.812 shell=6
+  T=0.192 ordered=0.789 shell=6
+  T=0.168 ordered=0.827 shell=6
+  T=0.148 ordered=0.800 shell=6
+  T=0.130 ordered=0.803 shell=6
+  T=0.114 ordered=0.831 shell=6
+  T=0.100 ordered=0.829 shell=6
+  after condensing: {'ordered_fraction': 0.8010000586509705, 'median_disorder': 0.06194690242409706, 'typical_shell_count': 6.0, 'frac_hexagonal A2': 0.8010000586509705}  (1710s)
+  heal start  H/N=-2.966271e+00  {'cycle': 0, 'enthalpy_per_n': -2.9662705078125, 'accepted': None, 'ordered_fraction': 0.8010000586509705, 'median_disorder': 0.06194690242409706, 'typical_shell_count': 6.0, 'frac_hexagonal A2': 0.8010000586509705}
+  heal   1 hot=   22 ACCEPT H/N=-2.966831e+00 ordered=0.799
+  heal   2 hot=   88 reject H/N=-2.966831e+00 ordered=0.799
+  heal   3 hot=  125 ACCEPT H/N=-2.967321e+00 ordered=0.802
+  heal   4 hot=   31 reject H/N=-2.967321e+00 ordered=0.802
+  heal   5 hot=   49 ACCEPT H/N=-2.969072e+00 ordered=0.803
+  heal   6 hot=  109 reject H/N=-2.969072e+00 ordered=0.803
+  heal   7 hot=   81 ACCEPT H/N=-2.969099e+00 ordered=0.803
+  heal   8 hot=   88 reject H/N=-2.969099e+00 ordered=0.803
+  heal   9 hot=   60 ACCEPT H/N=-2.970631e+00 ordered=0.804
+  heal  10 hot=   61 ACCEPT H/N=-2.970666e+00 ordered=0.804
+  heal  11 hot=  138 reject H/N=-2.970666e+00 ordered=0.804
+  heal  12 hot=   74 ACCEPT H/N=-2.971295e+00 ordered=0.805
+  heal  13 hot=   25 reject H/N=-2.971295e+00 ordered=0.805
+  heal  14 hot=   73 reject H/N=-2.971295e+00 ordered=0.805
+  heal  15 hot=   54 reject H/N=-2.971295e+00 ordered=0.805
+  heal  16 hot=   32 ACCEPT H/N=-2.972127e+00 ordered=0.804
+  heal  17 hot=  140 reject H/N=-2.972127e+00 ordered=0.804
+  heal  18 hot=  103 reject H/N=-2.972127e+00 ordered=0.804
+  heal  19 hot=  120 reject H/N=-2.972127e+00 ordered=0.804
+  heal  20 hot=   55 reject H/N=-2.972127e+00 ordered=0.804
+  after healing: {'ordered_fraction': 0.8040000200271606, 'median_disorder': 0.07017543911933899, 'typical_shell_count': 6.0, 'frac_hexagonal A2': 0.8040000200271606}  (3230s)
+=== atoms D=3 N=4000 box filling=0.45
+  ordered threshold (glass-calibrated) = 0.140

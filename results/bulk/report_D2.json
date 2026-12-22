@@ -1,0 +1,392 @@
+[
+ {
+  "dim": 2,
+  "n": 2000,
+  "seconds": 455,
+  "known_best_density": 0.9068996821171089,
+  "density_after_cooling": 0.8677657886955848,
+  "density_after_healing": 0.8888003522819912,
+  "cooling": {
+   "ordered_fraction": 0.7890000343322754,
+   "median_disorder": 0.08953773975372314,
+   "frac_hexagonal A2": 0.7890000343322754
+  },
+  "healing": {
+   "ordered_fraction": 0.9130000472068787,
+   "median_disorder": 0.028083639219403267,
+   "frac_hexagonal A2": 0.9130000472068787
+  },
+  "kissing_estimate": 5.769515037536621,
+  "heal_accepted": 17,
+  "heal_history": [
+   {
+    "cycle": 0,
+    "enthalpy_per_n": 0.008897091832756996,
+    "accepted": null,
+    "ordered_fraction": 0.7935000658035278,
+    "median_disorder": 0.08468769490718842,
+    "frac_hexagonal A2": 0.7935000658035278
+   },
+   {
+    "cycle": 1,
+    "enthalpy_per_n": 0.008886791675090789,
+    "accepted": true,
+    "hot_points": 179,
+    "ordered_fraction": 0.7885000109672546,
+    "median_disorder": 0.0878269299864769,
+    "frac_hexagonal A2": 0.7885000109672546
+   },
+   {
+    "cycle": 2,
+    "enthalpy_per_n": 0.008841253708600998,
+    "accepted": true,
+    "hot_points": 82,
+    "ordered_fraction": 0.8395000696182251,
+    "median_disorder": 0.0676182433962822,
+    "frac_hexagonal A2": 0.8395000696182251
+   },
+   {
+    "cycle": 3,
+    "enthalpy_per_n": 0.008824262397289276,
+    "accepted": true,
+    "hot_points": 134,
+    "ordered_fraction": 0.8645000457763672,
+    "median_disorder": 0.05136001855134964,
+    "frac_hexagonal A2": 0.8645000457763672
+   },
+   {
+    "cycle": 4,
+    "enthalpy_per_n": 0.00880768072605133,
+    "accepted": true,
+    "hot_points": 43,
+    "ordered_fraction": 0.8880000710487366,
+    "median_disorder": 0.04941102862358093,
+    "frac_hexagonal A2": 0.8880000710487366
+   },
+   {
+    "cycle": 5,
+    "enthalpy_per_n": 0.00879489721864462,
+    "accepted": true,
+    "hot_points": 193,
+    "ordered_fraction": 0.8865000605583191,
+    "median_disorder": 0.050694409757852554,
+    "frac_hexagonal A2": 0.8865000605583191
+   },
+   {
+    "cycle": 6,
+    "enthalpy_per_n": 0.00879489721864462,
+    "accepted": false,
+    "hot_points": 144,
+    "ordered_fraction": 0.8865000605583191,
+    "median_disorder": 0.050694409757852554,
+    "frac_hexagonal A2": 0.8865000605583191
+   },
+   {
+    "cycle": 7,
+    "enthalpy_per_n": 0.00879369719684124,
+    "accepted": true,
+    "hot_points": 106,
+    "ordered_fraction": 0.8890000581741333,
+    "median_disorder": 0.051253028213977814,
+    "frac_hexagonal A2": 0.8890000581741333
+   },
+   {
+    "cycle": 8,
+    "enthalpy_per_n": 0.00879369719684124,
+    "accepted": false,
+    "hot_points": 83,
+    "ordered_fraction": 0.8890000581741333,
+    "median_disorder": 0.051253028213977814,
+    "frac_hexagonal A2": 0.8890000581741333
+   },
+   {
+    "cycle": 9,
+    "enthalpy_per_n": 0.008789745851159094,
+    "accepted": true,
+    "hot_points": 44,
+    "ordered_fraction": 0.8870000243186951,
+    "median_disorder": 0.051718663424253464,
+    "frac_hexagonal A2": 0.8870000243186951
+   },
+   {
+    "cycle": 10,
+    "enthalpy_per_n": 0.008779187193512917,
+    "accepted": true,
+    "hot_points": 65,
+    "ordered_fraction": 0.893000066280365,
+    "median_disorder": 0.04935159534215927,
+    "frac_hexagonal A2": 0.893000066280365
+   },
+   {
+    "cycle": 11,
+    "enthalpy_per_n": 0.008779187193512917,
+    "accepted": false,
+    "hot_points": 191,
+    "ordered_fraction": 0.893000066280365,
+    "median_disorder": 0.04935159534215927,
+    "frac_hexagonal A2": 0.893000066280365
+   },
+   {
+    "cycle": 12,
+    "enthalpy_per_n": 0.008776112219691276,
+    "accepted": true,
+    "hot_points": 39,
+    "ordered_fraction": 0.893000066280365,
+    "median_disorder": 0.04543793573975563,
+    "frac_hexagonal A2": 0.893000066280365
+   },
+   {
+    "cycle": 13,
+    "enthalpy_per_n": 0.008770979485809804,
+    "accepted": true,
+    "hot_points": 60,
+    "ordered_fraction": 0.8950000405311584,
+    "median_disorder": 0.04477699100971222,
+    "frac_hexagonal A2": 0.8950000405311584
+   },
+   {
+    "cycle": 14,
+    "enthalpy_per_n": 0.008770979485809804,
+    "accepted": false,
+    "hot_points": 100,
+    "ordered_fraction": 0.8950000405311584,
+    "median_disorder": 0.04477699100971222,
+    "frac_hexagonal A2": 0.8950000405311584
+   },
+   {
+    "cycle": 15,
+    "enthalpy_per_n": 0.008770979485809804,
+    "accepted": false,
+    "hot_points": 53,
+    "ordered_fraction": 0.8950000405311584,
+    "median_disorder": 0.04477699100971222,
+    "frac_hexagonal A2": 0.8950000405311584
+   },
+   {
+    "cycle": 16,
+    "enthalpy_per_n": 0.008770979485809804,
+    "accepted": false,
+    "hot_points": 143,
+    "ordered_fraction": 0.8950000405311584,
+    "median_disorder": 0.04477699100971222,
+    "frac_hexagonal A2": 0.8950000405311584
+   },
+   {
+    "cycle": 17,
+    "enthalpy_per_n": 0.008769247422516346,
+    "accepted": true,
+    "hot_points": 56,
+    "ordered_fraction": 0.9015000462532043,
+    "median_disorder": 0.04700484871864319,
+    "frac_hexagonal A2": 0.9015000462532043
+   },
+   {
+    "cycle": 18,
+    "enthalpy_per_n": 0.008761898048222066,
+    "accepted": true,
+    "hot_points": 91,
+    "ordered_fraction": 0.9065000414848328,
+    "median_disorder": 0.043814435601234436,
+    "frac_hexagonal A2": 0.9065000414848328
+   },
+   {
+    "cycle": 19,
+    "enthalpy_per_n": 0.008758976798653603,
+    "accepted": true,
+    "hot_points": 51,
+    "ordered_fraction": 0.9085000157356262,
+    "median_disorder": 0.043814435601234436,
+    "frac_hexagonal A2": 0.9085000157356262
+   },
+   {
+    "cycle": 20,
+    "enthalpy_per_n": 0.008758672497272493,
+    "accepted": true,
+    "hot_points": 104,
+    "ordered_fraction": 0.9035000205039978,
+    "median_disorder": 0.04305044561624527,
+    "frac_hexagonal A2": 0.9035000205039978
+   },
+   {
+    "cycle": 21,
+    "enthalpy_per_n": 0.008758672497272493,
+    "accepted": false,
+    "hot_points": 113,
+    "ordered_fraction": 0.9035000205039978,
+    "median_disorder": 0.04305044561624527,
+    "frac_hexagonal A2": 0.9035000205039978
+   },
+   {
+    "cycle": 22,
+    "enthalpy_per_n": 0.008758672497272493,
+    "accepted": false,
+    "hot_points": 226,
+    "ordered_fraction": 0.9035000205039978,
+    "median_disorder": 0.04305044561624527,
+    "frac_hexagonal A2": 0.9035000205039978
+   },
+   {
+    "cycle": 23,
+    "enthalpy_per_n": 0.008758672497272493,
+    "accepted": false,
+    "hot_points": 89,
+    "ordered_fraction": 0.9035000205039978,
+    "median_disorder": 0.04305044561624527,
+    "frac_hexagonal A2": 0.9035000205039978
+   },
+   {
+    "cycle": 24,
+    "enthalpy_per_n": 0.008753801326155664,
+    "accepted": true,
+    "hot_points": 196,
+    "ordered_fraction": 0.9050000309944153,
+    "median_disorder": 0.04305044561624527,
+    "frac_hexagonal A2": 0.9050000309944153
+   },
+   {
+    "cycle": 25,
+    "enthalpy_per_n": 0.008753801326155664,
+    "accepted": false,
+    "hot_points": 113,
+    "ordered_fraction": 0.9050000309944153,
+    "median_disorder": 0.04305044561624527,
+    "frac_hexagonal A2": 0.9050000309944153
+   },
+   {
+    "cycle": 26,
+    "enthalpy_per_n": 0.008753801326155664,
+    "accepted": false,
+    "hot_points": 119,
+    "ordered_fraction": 0.9050000309944153,
+    "median_disorder": 0.04305044561624527,
+    "frac_hexagonal A2": 0.9050000309944153
+   },
+   {
+    "cycle": 27,
+    "enthalpy_per_n": 0.00874839241564274,
+    "accepted": true,
+    "hot_points": 43,
+    "ordered_fraction": 0.9165000319480896,
+    "median_disorder": 0.032004207372665405,
+    "frac_hexagonal A2": 0.9165000319480896
+   },
+   {
+    "cycle": 28,
+    "enthalpy_per_n": 0.00874839241564274,
+    "accepted": false,
+    "hot_points": 153,
+    "ordered_fraction": 0.9165000319480896,
+    "median_disorder": 0.032004207372665405,
+    "frac_hexagonal A2": 0.9165000319480896
+   },
+   {
+    "cycle": 29,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": true,
+    "hot_points": 81,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 30,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 37,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 31,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 71,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 32,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 158,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 33,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 212,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 34,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 125,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 35,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 182,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 36,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 62,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 37,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 81,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 38,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 55,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 39,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 60,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   },
+   {
+    "cycle": 40,
+    "enthalpy_per_n": 0.008747262943089008,
+    "accepted": false,
+    "hot_points": 131,
+    "ordered_fraction": 0.9130000472068787,
+    "median_disorder": 0.028083639219403267,
+    "frac_hexagonal A2": 0.9130000472068787
+   }
+  ]
+ }
+]

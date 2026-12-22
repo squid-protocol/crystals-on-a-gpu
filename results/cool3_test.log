@@ -1,0 +1,24 @@
+threshold (0.12682926654815674, 0.7241176723311981) 3s
+t=0.1 P*=  5.0 phi=0.5266 {'ordered_fraction': 0.056, 'median_disorder': 1.0, 'typical_shell_count': 4.0, 'frac_FCC (D3)': 0.056, 'frac_HCP': 0.0} 47s
+t=0.2 P*=  8.7 phi=0.5845 {'ordered_fraction': 0.0, 'median_disorder': 0.509, 'typical_shell_count': 5.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.0} 81s
+t=0.3 P*= 10.2 phi=0.6002 {'ordered_fraction': 0.0, 'median_disorder': 0.443, 'typical_shell_count': 5.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.0} 109s
+t=0.4 P*= 12.0 phi=0.6136 {'ordered_fraction': 0.0, 'median_disorder': 0.402, 'typical_shell_count': 6.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.0} 136s
+t=0.5 P*= 14.1 phi=0.6305 {'ordered_fraction': 0.0, 'median_disorder': 0.353, 'typical_shell_count': 6.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.0} 159s
+t=0.6 P*= 16.6 phi=0.6413 {'ordered_fraction': 0.0, 'median_disorder': 0.321, 'typical_shell_count': 7.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.0} 181s
+t=0.7 P*= 19.6 phi=0.6572 {'ordered_fraction': 0.001, 'median_disorder': 0.285, 'typical_shell_count': 8.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.001} 200s
+t=0.8 P*= 23.0 phi=0.6696 {'ordered_fraction': 0.001, 'median_disorder': 0.259, 'typical_shell_count': 8.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.001} 217s
+t=0.9 P*= 33.5 phi=0.6962 {'ordered_fraction': 0.009, 'median_disorder': 0.216, 'typical_shell_count': 10.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.009} 233s
+t=1.0 P*= 60.0 phi=0.7174 {'ordered_fraction': 0.043, 'median_disorder': 0.19, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.043} 245s
+final hard-sphere-ish density 0.6463 {'ordered_fraction': 0.05250000208616257, 'median_disorder': 0.1876484602689743, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.05250000208616257}
+threshold (0.13960114121437073, 0.6464407457913686) 3s
+t=0.1 P*=  5.0 phi=0.4414 {'ordered_fraction': 0.0, 'median_disorder': 0.472, 'typical_shell_count': 5.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.0} 60s
+t=0.2 P*=  8.7 phi=0.5041 {'ordered_fraction': 0.0, 'median_disorder': 0.33, 'typical_shell_count': 7.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.0} 99s
+t=0.3 P*= 10.2 phi=0.5207 {'ordered_fraction': 0.001, 'median_disorder': 0.317, 'typical_shell_count': 7.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.001} 135s
+t=0.4 P*= 12.0 phi=0.5411 {'ordered_fraction': 0.001, 'median_disorder': 0.281, 'typical_shell_count': 8.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.001} 169s
+t=0.5 P*= 14.1 phi=0.5564 {'ordered_fraction': 0.002, 'median_disorder': 0.272, 'typical_shell_count': 8.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.002} 202s
+t=0.6 P*= 16.6 phi=0.5741 {'ordered_fraction': 0.009, 'median_disorder': 0.241, 'typical_shell_count': 9.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.009} 242s
+t=0.7 P*= 19.6 phi=0.5889 {'ordered_fraction': 0.012, 'median_disorder': 0.229, 'typical_shell_count': 9.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.012} 283s
+t=0.8 P*= 23.0 phi=0.6051 {'ordered_fraction': 0.045, 'median_disorder': 0.211, 'typical_shell_count': 10.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.045} 319s
+t=0.9 P*= 33.5 phi=0.6335 {'ordered_fraction': 0.072, 'median_disorder': 0.196, 'typical_shell_count': 10.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.072} 347s
+t=1.0 P*= 60.0 phi=0.6537 {'ordered_fraction': 0.105, 'median_disorder': 0.189, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.105} 373s
+final hard-sphere-ish density 0.6494 {'ordered_fraction': 0.12200000882148743, 'median_disorder': 0.1875, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.12200000882148743}

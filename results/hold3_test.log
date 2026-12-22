@@ -1,0 +1,17 @@
+threshold (0.14204545319080353, 0.6483843973573571)
+50k steps phi=0.6007 quenched-order={'ordered_fraction': 0.107, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.107} 63s
+100k steps phi=0.6018 quenched-order={'ordered_fraction': 0.117, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.117} 104s
+150k steps phi=0.6062 quenched-order={'ordered_fraction': 0.109, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.109} 144s
+200k steps phi=0.6111 quenched-order={'ordered_fraction': 0.088, 'typical_shell_count': 11.0, 'frac_FCC (D3)': 0.0, 'frac_HCP': 0.088} 185s
+250k steps phi=0.6273 quenched-order={'ordered_fraction': 0.14, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.046, 'frac_HCP': 0.094} 222s
+300k steps phi=0.6453 quenched-order={'ordered_fraction': 0.656, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.401, 'frac_HCP': 0.255} 260s
+350k steps phi=0.6438 quenched-order={'ordered_fraction': 0.664, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.397, 'frac_HCP': 0.267} 298s
+400k steps phi=0.6452 quenched-order={'ordered_fraction': 0.661, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.398, 'frac_HCP': 0.263} 342s
+450k steps phi=0.6433 quenched-order={'ordered_fraction': 0.678, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.403, 'frac_HCP': 0.275} 391s
+500k steps phi=0.6430 quenched-order={'ordered_fraction': 0.66, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.388, 'frac_HCP': 0.272} 437s
+550k steps phi=0.6433 quenched-order={'ordered_fraction': 0.663, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.245, 'frac_HCP': 0.418} 479s
+600k steps phi=0.6492 quenched-order={'ordered_fraction': 0.735, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.052, 'frac_HCP': 0.683} 519s
+650k steps phi=0.6525 quenched-order={'ordered_fraction': 0.778, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.069, 'frac_HCP': 0.709} 564s
+700k steps phi=0.6511 quenched-order={'ordered_fraction': 0.768, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.059, 'frac_HCP': 0.71} 609s
+750k steps phi=0.6501 quenched-order={'ordered_fraction': 0.794, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.062, 'frac_HCP': 0.732} 649s
+800k steps phi=0.6525 quenched-order={'ordered_fraction': 0.811, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.045, 'frac_HCP': 0.766} 692s
