@@ -122,7 +122,7 @@ def glass(args):
             draw_points(ax, b, p, f"{lab}: {done[k]:,} steps")
         fig.text(0.5, 0.95, f"Same {args.n:,} random disks, two cooling speeds   ({100 * f // nfr}% of the cooling)",
                  ha="center", fontsize=13, color=FG)
-        fig.text(0.5, 0.025, "color = which way the local crystal points    grey = disordered",
+        fig.text(0.5, 0.025, "color = which way the local crystal points    gray = disordered",
                  ha="center", color=DIM, fontsize=10)
         fr.add(fig, repeat=12 if f == nfr else 1)
         print(f"frame {f}/{nfr}  ordered(|psi6|>0.7): fast {stats['fast']:.2f} slow {stats['slow']:.2f}", flush=True)
@@ -244,7 +244,8 @@ def axes_figure(args):
             ax.text(x[i], y[i] - 0.28, lab, ha="center", va="top", color=FG, fontsize=11)
         ax.annotate("", (x[ih], y[ih]), (x[ih], y[i1]), arrowprops=dict(arrowstyle="<->", color="#f85149", lw=1.5))
         ax.plot([x[i1], x[ih]], [y[i1], y[i1]], color="#f85149", lw=1, ls=":")
-        ax.text(x[ih] + 0.2, (y[ih] + y[i1]) / 2, hill, color="#f85149", fontsize=11, va="center")
+        ax.text(x[ih] + 0.15, (y[ih] + y[i1]) / 2, hill, color="#f85149", fontsize=11, va="center",
+                bbox=dict(boxstyle="round,pad=0.2", facecolor=BG, edgecolor="none"), zorder=4)
         ax.set_ylim(min(y) - 0.75, max(y) + 0.3)
     fig.suptitle("The same picture, two labels", fontsize=14, color=FG)
     OUT.mkdir(parents=True, exist_ok=True)

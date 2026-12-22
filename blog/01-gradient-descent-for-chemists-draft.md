@@ -4,7 +4,6 @@ date: 2026-12-22
 description: "A chemist's guide to gradient descent, tested with simulated crystals on a home graphics card."
 series: "Crystals on a GPU"
 series_order: 1
-status: draft
 ---
 
 Candy makers use a trick every chemist would recognize. Boil sugar syrup until almost no water
@@ -58,12 +57,12 @@ liquid has.
 A milder version shows up in two dimensions, where disks crystallize far more easily. There
 fast cooling leaves a patchwork of tiny crystals, and slow cooling grows a few large ones.
 
-![Two panels of 1,200 disks. Cooled fast, they end as a patchwork of tiny crystals and gray disorder. Cooled slowly, they grow three large crystals.](assets/glass-vs-crystal-2d.gif)
+![Two panels of 1,200 disks. Cooled fast, they end as a patchwork of tiny crystals and gray disorder. Cooled slowly, they grow a few large crystals.](assets/glass-vs-crystal-2d.gif)
 
 *The same 1,200 random disks, cooled over 1,500 steps (left) and 40,000 steps (right). Each disk
 is colored by the direction its neighbors line up in, so one crystal shows as one color, and
 gray disks have little or no hexagonal order. At the end, 56% of the disks on the left sit in
-well-ordered surroundings, against 90% on the right (90% to 94% across three repeats).*
+well-ordered surroundings, against 92% on the right (90% to 94% across four renders).*
 
 ## Temperature, and the noise that stands in for it
 
