@@ -130,8 +130,8 @@ standard model materials scientists use to study freezing.
 ## Question 6: can it handle more dimensions?
 
 Big boxes of dots stop crystallizing as the dimension rises. Eight four-dimensional runs of
-4,096 dots each, held at four different pressures, have gone more than 800,000 steps without
-forming a crystal. That is about five hours on my graphics card.
+4,096 dots each, held at four different pressures, went a million steps without forming a
+crystal. That took about six and a half hours on my graphics card.
 
 That is a known wall, so I went back to tiny repeating boxes, where the shape of the box itself
 becomes the lattice. From random starts, with long enough runs, the program found the densest
@@ -191,8 +191,8 @@ know that when I started, and every wall I hit had already been documented, usua
 Still, a chemist's intuition got surprisingly far, the known answers kept it honest, and reading
 the field afterwards explained why the results came out the way they did.
 
-My eight big 4D runs have gone more than 800,000 steps, about five hours, and none of them has
-found a seed. That is the wall van Meel and his colleagues measured in 2009, met again on a home
+My eight big 4D runs went a million steps, about six and a half hours, and none of them found a
+seed. That is the wall van Meel and his colleagues measured in 2009, met again on a home
 graphics card.
 
 The question that brought me here is still open. Four dimensions has no accepted proof, and

@@ -81,3 +81,52 @@
     790000 steps  ordered 0.05 0.06 0.08 0.10 0.05 0.06 0.08 0.10   done 0/8
     800000 steps  ordered 0.05 0.07 0.08 0.10 0.05 0.06 0.07 0.09   done 0/8
     810000 steps  ordered 0.05 0.07 0.07 0.09 0.05 0.08 0.08 0.10   done 0/8
+    820000 steps  ordered 0.05 0.07 0.08 0.09 0.05 0.07 0.08 0.09   done 0/8
+    830000 steps  ordered 0.05 0.06 0.08 0.10 0.05 0.06 0.08 0.10   done 0/8
+    840000 steps  ordered 0.04 0.06 0.08 0.09 0.04 0.06 0.07 0.10   done 0/8
+    850000 steps  ordered 0.04 0.06 0.08 0.10 0.05 0.07 0.07 0.09   done 0/8
+    860000 steps  ordered 0.05 0.06 0.07 0.11 0.04 0.06 0.07 0.09   done 0/8
+    870000 steps  ordered 0.04 0.07 0.07 0.09 0.05 0.06 0.08 0.10   done 0/8
+    880000 steps  ordered 0.04 0.08 0.08 0.09 0.05 0.07 0.08 0.10   done 0/8
+    890000 steps  ordered 0.04 0.06 0.08 0.09 0.05 0.07 0.08 0.10   done 0/8
+    900000 steps  ordered 0.04 0.06 0.07 0.10 0.05 0.07 0.07 0.08   done 0/8
+    910000 steps  ordered 0.04 0.06 0.07 0.09 0.05 0.07 0.07 0.10   done 0/8
+    920000 steps  ordered 0.05 0.06 0.07 0.10 0.05 0.06 0.07 0.10   done 0/8
+    930000 steps  ordered 0.05 0.07 0.07 0.09 0.06 0.07 0.08 0.09   done 0/8
+    940000 steps  ordered 0.05 0.06 0.08 0.09 0.05 0.07 0.08 0.10   done 0/8
+    950000 steps  ordered 0.05 0.06 0.08 0.09 0.04 0.06 0.08 0.09   done 0/8
+    960000 steps  ordered 0.05 0.07 0.07 0.10 0.05 0.07 0.08 0.09   done 0/8
+    970000 steps  ordered 0.05 0.07 0.08 0.09 0.06 0.07 0.08 0.10   done 0/8
+    980000 steps  ordered 0.05 0.07 0.08 0.09 0.05 0.06 0.08 0.10   done 0/8
+    990000 steps  ordered 0.05 0.06 0.07 0.10 0.05 0.06 0.08 0.10   done 0/8
+   1000000 steps  ordered 0.05 0.06 0.08 0.09 0.05 0.07 0.08 0.10   done 0/8
+  crystallised (21435s): ordered 0.11 0.12 0.11 0.11 0.11 0.12 0.12 0.13
+  heal   1 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   2 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   3 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   4 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   5 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   6 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   7 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   8 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal   9 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  10 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  11 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  12 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  13 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  14 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  15 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  16 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  17 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  18 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  19 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  heal  20 accepted 0/8  (total kept [0, 0, 0, 0, 0, 0, 0, 0])
+  replica 0: ordered 0.11 -> 0.11  shell 19  density 0.4575  D4 (24-cell)=0.11
+  replica 1: ordered 0.12 -> 0.11  shell 19  density 0.4580  D4 (24-cell)=0.11
+  replica 2: ordered 0.11 -> 0.12  shell 19  density 0.4565  D4 (24-cell)=0.12
+  replica 3: ordered 0.11 -> 0.11  shell 19  density 0.4589  D4 (24-cell)=0.11
+  replica 4: ordered 0.11 -> 0.12  shell 19  density 0.4573  D4 (24-cell)=0.12
+  replica 5: ordered 0.12 -> 0.12  shell 19  density 0.4598  D4 (24-cell)=0.12
+  replica 6: ordered 0.12 -> 0.13  shell 19  density 0.4601  D4 (24-cell)=0.13
+  replica 7: ordered 0.13 -> 0.12  shell 19  density 0.4592  D4 (24-cell)=0.12
+wrote results/fast/spheres_D4_N4096_R8_s0.json  (23829s)
