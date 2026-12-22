@@ -1,0 +1,87 @@
+=== D=3 N=4000
+  glass baseline phi=0.6457; ordered threshold = 0.140
+  hold    50000 phi=0.6005 ordered=0.091
+  hold   100000 phi=0.6040 ordered=0.105
+  hold   150000 phi=0.6035 ordered=0.090
+  hold   200000 phi=0.6100 ordered=0.096
+  hold   250000 phi=0.6153 ordered=0.098
+  hold   300000 phi=0.6219 ordered=0.107
+  hold   350000 phi=0.6200 ordered=0.104
+  hold   400000 phi=0.6209 ordered=0.125
+  hold   450000 phi=0.6248 ordered=0.117
+  hold   500000 phi=0.6254 ordered=0.124
+  hold   550000 phi=0.6284 ordered=0.132
+  hold   600000 phi=0.6278 ordered=0.147
+  hold   650000 phi=0.6317 ordered=0.254
+  hold   700000 phi=0.6349 ordered=0.446
+  hold   750000 phi=0.6338 ordered=0.564
+  hold   800000 phi=0.6481 ordered=0.673
+  hold   850000 phi=0.6492 ordered=0.671
+  hold   900000 phi=0.6517 ordered=0.677
+  after cooling: phi=0.7313 {'ordered_fraction': 0.6772500276565552, 'median_disorder': 0.05118110403418541, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.6050000190734863, 'frac_HCP': 0.07225000113248825}  (1487s)
+  heal start  H/N=7.225482e-03  {'cycle': 0, 'enthalpy_per_n': 0.007225481756925583, 'accepted': None, 'ordered_fraction': 0.6937500238418579, 'median_disorder': 0.04911591485142708, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.6327500343322754, 'frac_HCP': 0.06100000441074371}
+  heal   1 hot= 1321 reject H/N=7.225482e-03 ordered=0.694
+  heal   2 hot= 1227 reject H/N=7.225482e-03 ordered=0.694
+  heal   3 hot=  708 reject H/N=7.225482e-03 ordered=0.694
+  heal   4 hot=  222 ACCEPT H/N=7.221550e-03 ordered=0.721
+  heal   5 hot= 1982 reject H/N=7.221550e-03 ordered=0.721
+  heal   6 hot= 1293 reject H/N=7.221550e-03 ordered=0.721
+  heal   7 hot=  330 ACCEPT H/N=7.219668e-03 ordered=0.687
+  heal   8 hot= 2697 reject H/N=7.219668e-03 ordered=0.687
+  heal   9 hot= 1841 reject H/N=7.219668e-03 ordered=0.687
+  heal  10 hot=  159 ACCEPT H/N=7.218800e-03 ordered=0.725
+  heal  11 hot= 1321 reject H/N=7.218800e-03 ordered=0.725
+  heal  12 hot= 2102 reject H/N=7.218800e-03 ordered=0.725
+  heal  13 hot= 2452 reject H/N=7.218800e-03 ordered=0.725
+  heal  14 hot= 1048 reject H/N=7.218800e-03 ordered=0.725
+  heal  15 hot=  655 ACCEPT H/N=7.211292e-03 ordered=0.717
+  heal  16 hot=  915 ACCEPT H/N=7.203829e-03 ordered=0.760
+  heal  17 hot= 2536 reject H/N=7.203829e-03 ordered=0.760
+  heal  18 hot=  768 reject H/N=7.203829e-03 ordered=0.760
+  heal  19 hot=  521 reject H/N=7.203829e-03 ordered=0.760
+  heal  20 hot=  580 reject H/N=7.203829e-03 ordered=0.760
+  heal  21 hot= 1334 reject H/N=7.203829e-03 ordered=0.760
+  heal  22 hot= 2317 reject H/N=7.203829e-03 ordered=0.760
+  heal  23 hot=  690 reject H/N=7.203829e-03 ordered=0.760
+  heal  24 hot= 1858 reject H/N=7.203829e-03 ordered=0.760
+  heal  25 hot=  403 reject H/N=7.203829e-03 ordered=0.760
+  heal  26 hot=  859 reject H/N=7.203829e-03 ordered=0.760
+  heal  27 hot= 1172 reject H/N=7.203829e-03 ordered=0.760
+  heal  28 hot=  354 reject H/N=7.203829e-03 ordered=0.760
+  heal  29 hot=  191 reject H/N=7.203829e-03 ordered=0.760
+  heal  30 hot=  452 reject H/N=7.203829e-03 ordered=0.760
+  heal  31 hot=  690 reject H/N=7.203829e-03 ordered=0.760
+  heal  32 hot= 1372 reject H/N=7.203829e-03 ordered=0.760
+  heal  33 hot= 1345 reject H/N=7.203829e-03 ordered=0.760
+  heal  34 hot=  589 ACCEPT H/N=7.202265e-03 ordered=0.783
+  heal  35 hot=  661 reject H/N=7.202265e-03 ordered=0.783
+  heal  36 hot= 2097 reject H/N=7.202265e-03 ordered=0.783
+  heal  37 hot= 2354 reject H/N=7.202265e-03 ordered=0.783
+  heal  38 hot= 1527 reject H/N=7.202265e-03 ordered=0.783
+  heal  39 hot= 1072 reject H/N=7.202265e-03 ordered=0.783
+  heal  40 hot= 2474 reject H/N=7.202265e-03 ordered=0.783
+  after healing: phi=0.7364 {'ordered_fraction': 0.7825000286102295, 'median_disorder': 0.03125, 'typical_shell_count': 12.0, 'frac_FCC (D3)': 0.7147500514984131, 'frac_HCP': 0.0677500069141388}  (2241s)
+  final density cooled=0.7064 healed=0.7098 (best known 0.7405); kissing ~11.8
+Traceback (most recent call last):
+  File "run_bulk.py", line 148, in <module>
+    main()
+    ~~~~^^
+  File "run_bulk.py", line 109, in main
+    ax.plot(grid, prof.cpu(), ls=":", lw=1, label=f"ideal {name}")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.13/site-packages/matplotlib/axes/_axes.py", line 1792, in plot
+    lines = [*self._get_lines(self, *args, data=data, **kwargs)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.13/site-packages/matplotlib/axes/_base.py", line 331, in __call__
+    yield from self._plot_args(
+               ~~~~~~~~~~~~~~~^
+        axes, this, kwargs, ambiguous_fmt_datakey=ambiguous_fmt_datakey,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        return_kwargs=return_kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ".venv/lib/python3.13/site-packages/matplotlib/axes/_base.py", line 509, in _plot_args
+    raise ValueError(f"x and y must have same first dimension, but "
+                     f"have shapes {x.shape} and {y.shape}")
+ValueError: x and y must have same first dimension, but have shapes (75,) and (40,)

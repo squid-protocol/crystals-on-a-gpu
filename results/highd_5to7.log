@@ -1,0 +1,6 @@
+dim=5 steps=4000: D5 found 28/64  best density 0.45497  all={None: 36, 'D5': 28}
+dim=6 steps=4000: E6 found 2/64  best density 0.35838  all={None: 61, 'E6': 2, 'D6': 1}
+dim=7 steps=4000: E7 found 1/64  best density 0.26025  all={None: 63, 'E7': 1}
+dim=5 steps=20000: D5 found 59/64  best density 0.46526  all={None: 1, 'A5': 4, 'D5': 59}
+dim=6 steps=20000: E6 found 60/64  best density 0.37294  all={'E6': 60, 'D6': 2, 'E6*': 1, None: 1}
+dim=7 steps=20000: E7 found 63/64  best density 0.29529  all={'E7': 63, None: 1}

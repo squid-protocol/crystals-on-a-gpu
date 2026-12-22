@@ -9,6 +9,7 @@ Output: blog/assets/*.gif. Each command prints the numbers its caption should qu
 from __future__ import annotations
 
 import argparse
+import itertools
 import colorsys
 import math
 import shutil
@@ -254,10 +255,227 @@ def axes_figure(args):
     print(f"wrote {out} ({out.stat().st_size / 1e3:.0f} kB)")
 
 
+# ----------------------------------------------------------------------------- 5. distance fingerprint (static)
+def fingerprint(args):
+    """Neighbor distances seen by each dot: a random cloud (smear) vs the program's best 3D result (spikes)."""
+    from spheres.analyze import density, neighbour_distances
+    from spheres.sim import RelaxConfig, relax
+    g = torch.Generator().manual_seed(args.seed)
+    # random cloud: 2,000 uniform points in a periodic unit cube, distances in units of the mean nearest distance
+    x = torch.rand(2000, 3, generator=g, dtype=torch.float64)
+    d = x[:, None, :] - x[None, :, :]
+    d = d - torch.round(d)
+    r = d.norm(dim=-1) + torch.eye(2000, dtype=torch.float64) * 9
+    r = r / r.min(dim=1).values.mean()
+    rand = r[r < 2.5].numpy()
+    # crystal: best of 64 small-cell runs (4 dots per cell)
+    s, h = relax(RelaxConfig(dim=3, n_points=4, trials=64, seed=args.seed))
+    dens = torch.tensor([density(s[b], h[b]) for b in range(s.shape[0])])
+    b = int(dens.argmax())
+    _, rows = neighbour_distances(s[b], h[b], rcut=2.5)
+    cryst = np.concatenate([np.asarray(rr) for rr in rows])
+    npts = len(rows)
+    bins = np.linspace(0, 2.5, 251)
+    fig, axes = plt.subplots(1, 2, figsize=(10, 4.2), sharey=False)
+    fig.subplots_adjust(left=0.07, right=0.98, top=0.83, bottom=0.15, wspace=0.18)
+    hr, _ = np.histogram(rand, bins); hc, _ = np.histogram(cryst, bins)
+    for ax, hh, n, title, col in ((axes[0], hr, 2000, "A random cloud", "#7d8590"),
+                                  (axes[1], hc, npts, f"After relaxing (density {float(dens[b]):.4f})", "#58a6ff")):
+        ax.bar(bins[:-1], hh / n, width=bins[1] - bins[0], align="edge", color=col)
+        ax.set_title(title, fontsize=13, color=FG)
+        ax.set_xlabel("distance to a neighbor (1 = nearest)", color=FG, fontsize=11)
+        ax.set_xlim(0, 2.5)
+        for sp in ("top", "right"):
+            ax.spines[sp].set_visible(False)
+    axes[0].set_ylabel("neighbors per dot", color=FG, fontsize=11)
+    from matplotlib.ticker import MaxNLocator
+    axes[1].yaxis.set_major_locator(MaxNLocator(integer=True))
+    shells = []                                            # label each spike with its measured count
+    for k in np.nonzero(hc)[0]:
+        if shells and k - shells[-1][1] <= 2:
+            shells[-1] = (shells[-1][0] + hc[k], k, shells[-1][2])
+        else:
+            shells.append((hc[k], k, k))
+    for cnt, k1, k0 in shells:
+        n = cnt / npts
+        if n >= 1:
+            axes[1].text(bins[(k0 + k1) // 2], n + 0.3, f"{n:.0f}", ha="center", color=FG, fontsize=11)
+    print("shells:", [(round(float(bins[k0]), 3), round(c / npts, 2)) for c, k1, k0 in shells])
+    fig.suptitle("What each dot sees around it, in 3D", fontsize=14, color=FG)
+    OUT.mkdir(parents=True, exist_ok=True)
+    out = OUT / "fingerprint-random-vs-crystal.png"
+    fig.savefig(out, dpi=150, facecolor=BG)
+    print(f"wrote {out}; crystal best density {float(dens[b]):.5f} (FCC 0.74048), {npts} dots per cell")
+
+
+# ----------------------------------------------------------------------------- 6-7. lattice illustrations (no simulation)
+def _greedy_match(start, target):
+    """Pair each start point with a distinct target, nearest pairs first (good enough for a picture)."""
+    d = ((start[:, None, :] - target[None, :, :]) ** 2).sum(-1)
+    order = np.dstack(np.unravel_index(np.argsort(d, axis=None), d.shape))[0]
+    used_s, used_t, perm = set(), set(), np.zeros(len(start), int)
+    for i, j in order:
+        if i not in used_s and j not in used_t:
+            used_s.add(i); used_t.add(j); perm[i] = j
+            if len(used_s) == len(start):
+                break
+    return target[perm]
+
+
+def _ease(t):
+    return t * t * (3 - 2 * t)
+
+
+def _hex_patch(nx, ny):
+    a1, a2 = np.array([1.0, 0.0]), np.array([0.5, 3 ** 0.5 / 2])
+    pts = np.array([i * a1 + j * a2 for j in range(ny) for i in range(-(j // 2), nx - (j // 2))])
+    return pts - pts.mean(0), a1, a2
+
+
+def ordering(args):
+    """2D: random dots -> hexagonal field; one dot's neighbor distances and a histogram, then a repeating tile."""
+    rng = np.random.default_rng(args.seed)
+    target, a1, a2 = _hex_patch(11, 11)
+    lo, hi = target.min(0), target.max(0)
+    start = rng.uniform(lo, hi, size=target.shape)
+    target = _greedy_match(start, target)
+    centre = int(np.argmin((target ** 2).sum(1)))
+    inner = np.nonzero((np.abs(target) < [3.2, 2.9]).all(1))[0]          # dots far from the edge
+    bins = np.linspace(0, 2.6, 40)
+    fig, (ax, axh) = plt.subplots(1, 2, figsize=(10, 4.8), gridspec_kw=dict(width_ratios=[1.15, 1]))
+    fig.subplots_adjust(left=0.02, right=0.97, top=0.86, bottom=0.14, wspace=0.12)
+    fr = Frames()
+    steps = 60
+    jitter = rng.normal(size=(steps + 1,) + target.shape)
+
+    def draw(p, title, tile=None, copies=()):
+        ax.clear(); axh.clear()
+        ax.set_aspect("equal"); ax.axis("off")
+        ax.set_xlim(lo[0] - 0.4, hi[0] + 0.4); ax.set_ylim(lo[1] - 0.4, hi[1] + 0.4)
+        c = p[centre]
+        r = np.linalg.norm(p - c, axis=1)
+        for k in np.nonzero((r > 0) & (r < 2.05))[0]:
+            ax.plot([c[0], p[k, 0]], [c[1], p[k, 1]], color="#58a6ff", lw=1, alpha=0.55, zorder=1)
+        ax.scatter(p[:, 0], p[:, 1], s=55, color="#c9d1d9", edgecolors=BG, zorder=2)
+        ax.scatter([c[0]], [c[1]], s=90, color="#f0b429", edgecolors=BG, zorder=3)
+        for off in copies:
+            q = np.array([[0, 0], a1, a1 + a2, a2, [0, 0]]) + off
+            ax.plot(q[:, 0], q[:, 1], color="#3fb950", lw=1.2, alpha=0.6, zorder=2)
+        if tile is not None:
+            q = np.array([[0, 0], a1, a1 + a2, a2, [0, 0]]) + tile
+            ax.fill(q[:, 0], q[:, 1], color="#3fb950", alpha=0.35, zorder=1)
+            ax.plot(q[:, 0], q[:, 1], color="#3fb950", lw=2.2, zorder=4)
+        # histogram of neighbor distances, every inner dot, in units of the typical nearest distance
+        d = np.linalg.norm(p[inner][:, None, :] - p[None, :, :], axis=-1)
+        d[d == 0] = np.inf
+        d = d / np.median(d.min(1))
+        h, _ = np.histogram(d[d < 2.6], bins)
+        hh = h / len(inner)
+        axh.bar(bins[:-1], hh, width=(bins[1] - bins[0]) * 0.9, align="edge", color="#58a6ff")
+        axh.set_xlim(0, 2.6); axh.set_ylim(0, 7.2)
+        if hh.max() < 2:
+            axh.text(1.3, 2.2, "spread thin across every distance", ha="center", color=DIM, fontsize=11)
+        elif hh.max() > 5.5:
+            for k in np.nonzero(hh > 3)[0]:
+                axh.text(bins[k] + (bins[1] - bins[0]) / 2, hh[k] + 0.15, f"{hh[k]:.0f}", ha="center", color=FG, fontsize=11)
+        axh.set_xlabel("distance to a neighbor (1 = nearest)", fontsize=11)
+        axh.set_ylabel("neighbors per dot", fontsize=11)
+        axh.set_title("What each dot sees", fontsize=12, color=FG)
+        for sp in ("top", "right"):
+            axh.spines[sp].set_visible(False)
+        fig.suptitle(title, fontsize=14, color=FG)
+
+    draw(start, "Random dots: every dot sees something different"); fr.add(fig, 18)
+    for s in range(1, steps + 1):
+        t = _ease(s / steps)
+        p = start + (target - start) * t + jitter[s] * 0.12 * (1 - t)
+        draw(p, "Jiggling into place" if s < steps else "Ordered: every dot sees the same thing")
+        fr.add(fig)
+    fr.add(fig, 16)
+    base = target[centre] - 0.0
+    offs = [base + i * a1 + j * a2 for j in range(-2, 3) for i in range(-3, 3)]
+    offs.sort(key=lambda o: np.linalg.norm(o - base))
+    draw(target, "One tile, repeated, makes the whole pattern", tile=base); fr.add(fig, 12)
+    for k in range(1, len(offs) + 1, 2):
+        draw(target, "One tile, repeated, makes the whole pattern", tile=base, copies=offs[:k]); fr.add(fig)
+    fr.add(fig, 30)
+    fr.done("random-to-lattice.gif", fps=12, width=900, colours=64)
+
+
+def lattices_123(args):
+    """1D, 2D and 3D lattices forming from random dots (an illustration, not a simulation)."""
+    from mpl_toolkits.mplot3d import Axes3D  # noqa: F401
+    rng = np.random.default_rng(args.seed)
+    t1 = np.stack([np.arange(12) - 5.5, np.zeros(12)], 1)
+    s1 = np.stack([np.sort(rng.uniform(-5.5, 5.5, 12)), np.zeros(12)], 1)
+    t2, a1, a2 = _hex_patch(7, 7)
+    s2 = rng.uniform(t2.min(0), t2.max(0), size=t2.shape); t2 = _greedy_match(s2, t2)
+    fcc = np.array([[0, 0, 0], [0.5, 0.5, 0], [0.5, 0, 0.5], [0, 0.5, 0.5]])
+    t3 = np.array([b + [i, j, k] for i in range(2) for j in range(2) for k in range(2) for b in fcc]
+                  + [[x, y, z] for x in (0, 1, 2) for y in (0, 1, 2) for z in (0, 1, 2) if 2 in (x, y, z)]
+                  + [[x, y, z] for x in (0.5, 1.5) for y in (0.5, 1.5) for z in (0, 2) ]
+                  + [[x, y, z] for x in (0.5, 1.5) for z in (0.5, 1.5) for y in (2,)]
+                  + [[x, y, z] for y in (0.5, 1.5) for z in (0.5, 1.5) for x in (2,)], float)
+    t3 = np.unique(np.round(t3, 3), axis=0) - 1.0
+    s3 = rng.uniform(-1, 1, size=t3.shape); t3 = _greedy_match(s3, t3)
+    fig = plt.figure(figsize=(12, 4.4))
+    fig.subplots_adjust(left=0.01, right=0.99, top=0.80, bottom=0.02, wspace=0.05)
+    ax1 = fig.add_subplot(1, 3, 1); ax2 = fig.add_subplot(1, 3, 2); ax3 = fig.add_subplot(1, 3, 3, projection="3d")
+    fr = Frames(); steps = 70
+    j1, j2, j3 = (rng.normal(size=(steps + 1,) + s.shape) for s in (s1, s2, s3))
+    j1[..., 1] = 0
+
+    def draw(p1, p2, p3, angle, title, cells=False, grid=False):
+        for tx in list(fig.texts):
+            tx.remove()
+        for a in (ax1, ax2):
+            a.clear(); a.set_aspect("equal"); a.axis("off")
+        ax3.clear(); ax3.set_axis_off()
+        ax1.set_xlim(-6.3, 6.3); ax1.set_ylim(-3, 3)
+        ax1.axhline(0, color="#30363d", lw=1, zorder=0)
+        ax1.scatter(p1[:, 0], p1[:, 1], s=70, color="#c9d1d9", edgecolors=BG, zorder=2)
+        ax2.set_xlim(t2[:, 0].min() - 0.6, t2[:, 0].max() + 0.6); ax2.set_ylim(t2[:, 1].min() - 0.6, t2[:, 1].max() + 0.6)
+        ax2.scatter(p2[:, 0], p2[:, 1], s=60, color="#c9d1d9", edgecolors=BG, zorder=2)
+        ax3.scatter(p3[:, 0], p3[:, 1], p3[:, 2], s=55, color="#c9d1d9", edgecolors=BG, depthshade=True)
+        ax3.set_xlim(-1.1, 1.1); ax3.set_ylim(-1.1, 1.1); ax3.set_zlim(-1.1, 1.1)
+        ax3.view_init(elev=18, azim=angle); ax3.set_box_aspect((1, 1, 1)); ax3.set_proj_type("ortho")
+        if grid:
+            for u in (-1, 0, 1):
+                for v in (-1, 0, 1):
+                    for line in (([-1, 1], [u, u], [v, v]), ([u, u], [-1, 1], [v, v]), ([u, u], [v, v], [-1, 1])):
+                        ax3.plot(*line, color="#30363d", lw=1)
+        if cells:
+            g = "#3fb950"
+            ax1.plot([-0.5, 0.5], [0, 0], color=g, lw=4, zorder=1)
+            c = t2[np.argmin((t2 ** 2).sum(1))]
+            q = np.array([[0, 0], a1, a1 + a2, a2, [0, 0]]) + c
+            ax2.fill(q[:, 0], q[:, 1], color=g, alpha=0.35); ax2.plot(q[:, 0], q[:, 1], color=g, lw=2)
+            for e0 in itertools.product((-1, 0), repeat=3):
+                for ax_i in range(3):
+                    if e0[ax_i] == -1:
+                        e1 = list(e0); e1[ax_i] = 0
+                        ax3.plot(*zip(e0, e1), color=g, lw=2)
+        for x, name in ((0.17, "1D: a row"), (0.5, "2D: a sheet"), (0.83, "3D: a solid")):
+            fig.text(x, 0.82, name, ha="center", fontsize=13, color=FG)
+        fig.suptitle(title, fontsize=14, color=FG)
+
+    draw(s1, s2, s3, 30, "Random dots"); fr.add(fig, 12)
+    for s in range(1, steps + 1):
+        t = _ease(s / steps); n = 0.15 * (1 - t)
+        draw(s1 + (t1 - s1) * t + j1[s] * n, s2 + (t2 - s2) * t + j2[s] * n, s3 + (t3 - s3) * t + j3[s] * n * 0.5,
+             30 + s, "Settling into lattices" if s < steps else "Lattices: the same spacing everywhere")
+        fr.add(fig)
+    for s in range(30):
+        draw(t1, t2, t3, 100 + 2 * s, "Lattices: the same spacing everywhere", grid=True); fr.add(fig)
+    for s in range(45):
+        draw(t1, t2, t3, 160 + 2 * s, "Each one is a single tile, repeated", cells=True, grid=True); fr.add(fig)
+    fr.done("lattices-1d-2d-3d.gif", fps=12, width=960, colours=64)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("which", choices=["glass", "landscape", "e8", "axes"])
+    ap.add_argument("which", choices=["glass", "landscape", "e8", "axes", "fingerprint", "ordering", "lattices"])
     ap.add_argument("--n", type=int, default=1200)
     ap.add_argument("--seed", type=int, default=0)
     a = ap.parse_args()
-    {"glass": glass, "landscape": landscape, "e8": e8, "axes": axes_figure}[a.which](a)
+    {"glass": glass, "landscape": landscape, "e8": e8, "axes": axes_figure, "fingerprint": fingerprint, "ordering": ordering, "lattices": lattices_123}[a.which](a)
